@@ -1,0 +1,14 @@
+{
+  "name": "notenest",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "npm install --prefix server && npm install --prefix client && npm run build --prefix client",
+    "start": "node server/index.js",
+    "dev": "node dev.mjs",
+    "test:server": "npm --prefix server test",
+    "test:client": "npm --prefix client test",
+    "verify:live": "node server/verify-live.mjs"
+  }
+}
